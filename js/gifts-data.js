@@ -82,7 +82,7 @@ window.ADVIENTO_GIFTS = [
   { dia: 3,  titulo: 'Táctica y estrategia', mensaje: 'Mi táctica es mirarte\naprender como sos\nquererte como sos\nmi táctica es hablarte\ny escucharte\nconstruir con palabras\nun puente indestructible\n\nmi táctica es\nquedarme en tu recuerdo\nno sé cómo ni sé\ncon qué pretexto\npero quedarme en vos\n\nmi táctica es\nser franco\ny saber que sos franca\ny que no nos vendamos\nsimulacros\npara que entre los dos\nno haya telón\nni abismos\n\nmi estrategia es\nen cambio\nmás profunda y más\nsimple\n\nmi estrategia es\nque un día cualquiera\nno sé cómo ni sé\ncon qué pretexto\npor fin me necesites.', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 4 ── */
-  { dia: 4,  titulo: '100 razones por las que te amo con mi alma.', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 4,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 5 ── */
   { dia: 5,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
