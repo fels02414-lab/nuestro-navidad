@@ -85,7 +85,7 @@ window.ADVIENTO_GIFTS = [
   { dia: 4,  titulo: '', mensaje: 'Tú y yo por siempre y para siempre.', tipo: 'imagen', media: 'img/Dibujo1.jpg', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 5 ── */
-  { dia: 5,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 5,  titulo: 'La Loquera feat. Charles Ans & Neto Peña', mensaje: 'El cielo azulado, tu pelo de lado\nQuizá por pura suerte fue que combinamos\nEstoy relajado, me traes todo mareado\nMi abuela me dijo que me vio enculado\nEstás como pa mi, sabes\nY yo estoy pa gustarte\nO pa escribirte canciones, no darte lecciones\nQuizás para amarteHoy disfruto este instante\nHoy me siento elegante\nY por ti pongo las manos al fuego\nA la mierda el ego yo vine a quemarme. \n <3', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 6 ── */
   { dia: 6,  titulo: '', mensaje: 'No te puedo decir lo mucho que te amo pero sí hay quienes lo pueden explicar un poco.  ', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [{ tipo: 'disco', src: 'audio/Te quiero tanto.mp3', portada: 'img/te quiero tanto.jpg',
