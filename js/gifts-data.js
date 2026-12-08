@@ -92,7 +92,7 @@ window.ADVIENTO_GIFTS = [
       titulo: 'Te quiero tanto', artista: 'Kevin Kaarl' }] },
 
   /* ── DÍA 7 ── */
-  { dia: 7,  titulo: 'Ojalá.', mensaje: 'Eres ese refugio donde puedo descansar \n la paz que me sana cuando ya no puedo más\n si te duele el alma y la vida es gris\n recuerda que aquí siempre para ti.\n Eres... la luz que me guia cuando pierdo el camino\n el látido constante que da sentido a lo vivido.\n Si alguna vez la tristeza te toca sin avisar\n aqui estaré amandóte sin parar', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 7,  titulo: 'Ojalá.', mensaje: 'Eres ese refugio donde puedo descansar \n la paz que me sana cuando ya no puedo más\n si te duele el alma y la vida es gris\n recuerda que aquí siempre para ti.\n Eres... la luz que me guia cuando pierdo el camino\n el látido constante que da sentido a lo vivido.\n Si alguna vez la tristeza te toca sin avisar\n aqui estaré amandóte sin parar', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [{ tipo: 'video',  src: 'video/VID_20260715_214233_329.mp4' }] },
 
   /* ── DÍA 8 ── */
   { dia: 8,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
