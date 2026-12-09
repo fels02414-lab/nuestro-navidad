@@ -98,7 +98,8 @@ window.ADVIENTO_GIFTS = [
   { dia: 8,  titulo: 'El Chocolate', mensaje: 'Ni el más rico \n chocolate se compara \n con el sabor de tus besos \n Ni el más lindo chocolate, \n con el color de tus ojos\n  que combinan con tu pelo.', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 9 ── */
-  { dia: 9,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 9,  titulo: '', mensaje: 'Nunca dudes de mi amor.', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [{tipo: 'disco', src: 'audio/Gone.mp3', portada: 'img/Gone.jpg',
+      titulo: 'San Lucas', artista: 'Kevin Kaarl'}] },
 
   /* ── DÍA 10 ── */
   { dia: 10, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
