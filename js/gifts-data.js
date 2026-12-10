@@ -102,7 +102,7 @@ window.ADVIENTO_GIFTS = [
       titulo: 'San Lucas', artista: 'Kevin Kaarl'}] },
 
   /* ── DÍA 10 ── */
-  { dia: 10, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 10, titulo: 'Amor mío, mi amor, amor hallado', mensaje: 'Amor mío, mi amor, amor hallado\nde pronto en la ostra de la muerte. \nQuiero comer contigo, estar, amar contigo,\nquiero tocarte, verte.\nMe lo digo, lo dicen en mi cuerpo\nlos hilos de mi sangre acostumbrada,\nlo dice este dolor y mis zapatos\ny mi boca y mi almohada.\nTe quiero, amor, amor absurdamente,\ntontamente, perdido, iluminado,\nsoñando rosas e inventando estrellas\ny diciéndote adiós yendo a tu lado.\nTe quiero desde el poste de la esquina,\ndesde la alfombra de ese cuarto a solas,\nen las sábanas tibias de tu cuerpo\ndonde se duerme un agua de amapolas.\nCabellera del aire desvelado,\nrío de noche, platanar oscuro,\ncolmena ciega, amor desenterrado,\n voy a seguir tus pasos hacia arriba,\nde tus pies a tu muslo y tu costado.\n\n -Jaime Sabines.', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 11 ── */
   { dia: 11, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
