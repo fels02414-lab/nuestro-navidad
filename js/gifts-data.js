@@ -114,7 +114,7 @@ window.ADVIENTO_GIFTS = [
   { dia: 13, titulo: '', mensaje: 'Cuando estoy contigo el mundo se siente menos pesado, deja de pesar todo lo que siento, siento que todo va a salir bien contigo y que nunca va a faltar amor entre nosotros. Te amodoro', tipo: 'imagen', media: 'img/IMG_20260715_224230_170.jpg', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 14 ── */
-  { dia: 14, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 14, titulo: '', mensaje: 'Te amo.', tipo: 'imagen', media: 'img/Langosta.png', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 15 ── */
   { dia: 15, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
