@@ -111,7 +111,7 @@ window.ADVIENTO_GIFTS = [
   { dia: 12, titulo: 'Staring', mensaje: 'Alright now, are you on my side\nHow I’ve got a secret to tell you\nCause I know that you havent heard\nBut what if I told you just how much I need you\nI ve got some news to tell you\nDo you need me too?You got me staring like a fool, yeah I know you want me too\nWhen you look back at me, ah girl I know you get me\nMy eyes and your eyes, the sunlight, it’s alright\nYeah how could I look right past ya, you got me staring at ya\n-Tipling rock', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 13 ── */
-  { dia: 13, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 13, titulo: '', mensaje: 'Cuando estpu contigo el mundo se siente menos pesado, deja de pesar todo lo que sient, siento que todo va a salir bien contigo y que nunca va a faltar amor entre nosotros. Te amodoro', tipo: 'imagen', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 14 ── */
   { dia: 14, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
