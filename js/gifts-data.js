@@ -117,7 +117,7 @@ window.ADVIENTO_GIFTS = [
   { dia: 14, titulo: '', mensaje: 'Te amo. \n Uan folr para otar folr', tipo: 'imagen', media: 'img/Langosta.png', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 15 ── */
-  { dia: 15, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 20, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 16 ── */
   { dia: 16, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
@@ -132,7 +132,7 @@ window.ADVIENTO_GIFTS = [
   { dia: 19, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 20 ── */
-  { dia: 20, titulo: '', mensaje: 'Tantas canciones, tanto amor que yo siento por ti', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [{ tipo: 'disco', src: 'audio/Carencias de cordura.mp3', portada: 'img/111.jpg',
+  { dia: 15, titulo: '', mensaje: 'Tantas canciones, tanto amor que yo siento por ti', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [{ tipo: 'disco', src: 'audio/Carencias de cordura.mp3', portada: 'img/111.jpg',
       titulo: 'Carencias de cordura', artista: 'Milo J' }] },
 
   /* ── DÍA 21 ── */
