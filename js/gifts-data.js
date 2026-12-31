@@ -79,16 +79,17 @@ window.ADVIENTO_GIFTS = [
   ] },
 
   /* ── DÍA 3 ── */
-  { dia: 3,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 3,  titulo: 'Táctica y estrategia', mensaje: 'Mi táctica es mirarte\naprender como sos\nquererte como sos\nmi táctica es hablarte\ny escucharte\nconstruir con palabras\nun puente indestructible\n\nmi táctica es\nquedarme en tu recuerdo\nno sé cómo ni sé\ncon qué pretexto\npero quedarme en vos\n\nmi táctica es\nser franco\ny saber que sos franca\ny que no nos vendamos\nsimulacros\npara que entre los dos\nno haya telón\nni abismos\n\nmi estrategia es\nen cambio\nmás profunda y más\nsimple\n\nmi estrategia es\nque un día cualquiera\nno sé cómo ni sé\ncon qué pretexto\npor fin me necesites.', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 4 ── */
-  { dia: 4,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 4,  titulo: '100 razones por las que te amo con mi alma.', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 5 ── */
   { dia: 5,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 6 ── */
-  { dia: 6,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 6,  titulo: '', mensaje: 'No te puedo decir lo mucho que te amo pero sí hay quienes lo pueden explicar un poco.  ', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [{ tipo: 'disco', src: 'audio/Te quiero tanto.mp3', portada: 'img/te quiero tanto.jpg',
+      titulo: 'Te quiero tanto', artista: 'Kevin Kaarl' }] },
 
   /* ── DÍA 7 ── */
   { dia: 7,  titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
@@ -130,7 +131,8 @@ window.ADVIENTO_GIFTS = [
   { dia: 19, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
 
   /* ── DÍA 20 ── */
-  { dia: 20, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
+  { dia: 20, titulo: '', mensaje: 'Tantas canciones, tanto amor que yo siento por ti', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [{ tipo: 'disco', src: 'audio/Carencias de cordura.mp3', portada: 'img/111.jpg',
+      titulo: 'Carencias de cordura', artista: 'Milo J' }] },
 
   /* ── DÍA 21 ── */
   { dia: 21, titulo: '', mensaje: '', tipo: 'texto', media: '', mediaAlt: '', habilitado: true, extras: [] },
